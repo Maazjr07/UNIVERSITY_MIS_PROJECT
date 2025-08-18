@@ -27,8 +27,7 @@ services:
       - "5000:5000"
     env_file:
       - ./server/.env
-    volumes:
-      - ./server:/usr/src/app
+    # Remove the volume mount to avoid overwriting node_modules
 
   frontend:
     build: .

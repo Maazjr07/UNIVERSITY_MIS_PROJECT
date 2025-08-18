@@ -10,10 +10,9 @@ export default defineConfig({
   server: {
     proxy: {
       '/api': {
-        target: 'http://localhost:5000', // backend running in Docker
+        target: 'http://172.18.0.2:30001', // ✅ CORRECT - your actual backend URL
         changeOrigin: true,
       },
     },
   },
 })
-

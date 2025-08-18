@@ -35,7 +35,7 @@ const CourseManagement: React.FC = () => {
 
   const fetchCourses = async () => {
     try {
-      const response = await axios.get('http://localhost:5000/api/courses');
+      const response = await axios.get('http://172.18.0.2:30001/api/courses');
       setCourses(response.data);
       setFilteredCourses(response.data);
     } catch (error) {
